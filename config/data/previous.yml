@@ -1,3 +1,13 @@
+- name: Toby Nieboer
+  photo: toby-nieboer.jpg
+  position: General Member
+  bio: |
+    Previously: President/Vice President/Secretary/General Member of the Ruby AU committee, co-organiser of [RubyConf AU 2019](https://rubyconf.org.au/2019), [RailsCamps](https://rails.camp) [22](https://railscamp22.wordpress.com/) and [24](https://railscamp24.wordpress.com/), and the [Melbourne Ruby meetup](https://www.meetup.com/en-AU/Ruby-On-Rails-Oceania-Melbourne/).
+    Currently: Talent acquisition at [Ferocia](https://ferocia.com.au).
+  github: tcn33
+  linkedin: tobynieboer
+  website: https://tcn33.com
+
 - name: Helen Stonehouse
   photo: helen-stonehouse.jpg
   position: General Member
@@ -29,7 +39,7 @@
     Also [Perth Ruby Meetup](https://www.meetup.com/roro-perth/members/?op=leaders) co-organiser.
   twitter: cueball_au
   github: cueball
-  
+
 - name: Claire Fernandes
   photo: claire-fernandes.jpg
   position: General Member
@@ -97,16 +107,6 @@
   twitter: Kieran_Andy
   github: TigerWolf
 
-- name: Toby Nieboer
-  photo: toby-nieboer.jpg
-  position: Secretary
-  bio: |
-    Previously: President/Vice President/General Member of the Ruby AU committee, co-organiser of [RubyConf AU 2019](https://rubyconf.org.au/2019), [RailsCamps](https://rails.camp) [22](https://railscamp22.wordpress.com/) and [24](https://railscamp24.wordpress.com/), and the [Melbourne Ruby meetup](https://www.meetup.com/en-AU/Ruby-On-Rails-Oceania-Melbourne/), technical recruiter at [Lookahead](https://lookahead.com.au), Automattic, and elsewhere.
-    Currently: Talent acquisition manager at [Linktree](https://linktr.ee).
-  twitter: tcn33
-  linkedin: tobynieboer
-  website: https://tcn33.blog
-
 - name: Ryan Bigg
   photo: ryan-bigg.png
   position: Treasurer
@@ -130,7 +130,7 @@
 - name: Pat Allan
   photo: pat-allan-new.jpg
   position: President
-  start: 
+  start:
     - "2018-12-18"
     - "2019-10-15"
   end:
@@ -212,7 +212,7 @@
 - name: Nick Wolf
   photo: nick-wolf.jpg
   position: President, Secretary, General Member
-  start: 
+  start:
     - "2020-10-12"
     - "2021-11-29"
     - "2022-11-28"
